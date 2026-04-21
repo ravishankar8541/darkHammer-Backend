@@ -30,7 +30,7 @@ exports.addInquiry = async (req, res) => {
 
         // Email Notification
         const mailOptions = {
-            from: `"Shri Components" <${process.env.EMAIL_USER}>`,
+            from: `"Dark Hammer" <${process.env.EMAIL_USER}>`,
             to: process.env.RECEIVER_EMAIL,
             replyTo: email,
             subject: `New Inquiry: ${subject}`,
