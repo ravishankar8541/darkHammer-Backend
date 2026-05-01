@@ -25,7 +25,7 @@ app.use(cors());
 
 
 app.use(cors({
-  origin: ['https://dark-hammer-frontend.vercel.app'], 
+  origin: ['https://www.darkhammerart.com'], 
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization'],
   credentials: true                  
